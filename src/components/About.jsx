@@ -47,14 +47,10 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in C++, Java, Python, PHP, 
-        and C#, with hands-on experience in both front-end and back-end development. 
-        Modern frameworks and libraries such as React JS, Angular, Spring Boot, and 
-        .NET Microservices. I specialize in building and integrating RESTful APIs with 
-        secure JWT Authentication for scalable and efficient systems. I'm a quick learner 
-        and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+        I'm an aspiring software engineer with hands-on experience in C#, HTML
+        and CSS. I have a passion for writing clean and reliable code. I'm a quick
+        learner and ready to learn anything. Let's work together to bring your
+        ideas to life!
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>

@@ -30,6 +30,22 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    if (loading) return;
+
+    const name = form.name.trim();
+    const email = form.email.trim();
+    const message = form.message.trim();
+
+    if (!name || !email || !message) {
+      alert("Please fill in your name, email and message before sending.");
+      return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      alert("Please enter a valid email address so I can reply to you.");
+      return;
+    }
+
     setLoading(true);
 
     emailjs
@@ -37,11 +53,12 @@ const Contact = () => {
         'service_2yn3hkd',
         'template_z9gv5dg',
         {
-          from_name: form.name,
+          from_name: name,
           to_name: "Sizwe Ndlovu",
-          from_email: form.email,
+          from_email: email,
+          reply_to: email,
           to_email: "thandoxsndlovu@gmail.com",
-          message: form.message,
+          message: message,
         },
         'ebig1nM7RzJce91HV'
       )
@@ -86,6 +103,7 @@ const Contact = () => {
             <input
               type='text'
               name='name'
+              required
               value={form.name}
               onChange={handleChange}
               placeholder="What's your good name?"
@@ -97,6 +115,7 @@ const Contact = () => {
             <input
               type='email'
               name='email'
+              required
               value={form.email}
               onChange={handleChange}
               placeholder="What's your web address?"
@@ -108,6 +127,7 @@ const Contact = () => {
             <textarea
               rows={7}
               name='message'
+              required
               value={form.message}
               onChange={handleChange}
               placeholder='What you want to say?'
@@ -117,7 +137,8 @@ const Contact = () => {
 
           <button
             type='submit'
-            className='bg-tertiary py-3 px-8 rounded-xl outline-none w-fit text-white font-bold shadow-md shadow-primary'
+            disabled={loading}
+            className='bg-tertiary py-3 px-8 rounded-xl outline-none w-fit text-white font-bold shadow-md shadow-primary disabled:opacity-60 disabled:cursor-not-allowed'
           >
             {loading ? "Sending..." : "Send"}
           </button>

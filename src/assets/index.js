@@ -33,6 +33,15 @@ import tripguide from "./tripguide.png";
 import netflix from "./netflix.png";
 import store from "./productstore.png";
 import weather from "./weather.png";
+import chatbotPreview from "./projects/chatbot.webp";
+import airbnbPreview from "./projects/airbnb.webp";
+import tictactoePreview from "./projects/tictactoe.webp";
+import amazonPreview from "./projects/amazon.webp";
+import urbanThreadsPreview from "./projects/urbanthreads.webp";
+import advicePreview from "./projects/advice.webp";
+import googleKeepPreview from "./projects/googlekeep.webp";
+import twitterPreview from "./projects/twitter.webp";
+import teslaPreview from "./projects/tesla.webp";
 
 export {
   logo,
@@ -67,4 +76,13 @@ export {
   netflix,
   weather,
   store,
+  chatbotPreview,
+  airbnbPreview,
+  tictactoePreview,
+  amazonPreview,
+  urbanThreadsPreview,
+  advicePreview,
+  googleKeepPreview,
+  twitterPreview,
+  teslaPreview,
 };
