@@ -6,6 +6,7 @@ import {
   javascript,
   typescript,
   html,
+  csharp,
   css,
   reactjs,
   redux,
@@ -75,6 +76,10 @@ const services = [
 ];
 
 const technologies = [
+  {
+    name: "C#",
+    icon: csharp,
+  },
   {
     name: "HTML 5",
     icon: html,
