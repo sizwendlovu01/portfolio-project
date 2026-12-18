@@ -42,6 +42,8 @@ import advicePreview from "./projects/advice.webp";
 import googleKeepPreview from "./projects/googlekeep.webp";
 import twitterPreview from "./projects/twitter.webp";
 import teslaPreview from "./projects/tesla.webp";
+import aiAssistantPreview from "./projects/aiassistant.webp";
+import citizenTrackerPreview from "./projects/citizentracker.webp";
 
 export {
   logo,
@@ -85,4 +87,6 @@ export {
   googleKeepPreview,
   twitterPreview,
   teslaPreview,
+  aiAssistantPreview,
+  citizenTrackerPreview,
 };

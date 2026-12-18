@@ -10,7 +10,7 @@ The site is a single-page React app with interactive 3D scenes built on Three.js
 - **Overview:** a short summary of who I am and the kind of engineer I want to become.
 - **Work:** a note for recruiters about what I bring to an engineering team.
 - **Tech:** the technologies I work with, shown as 3D icons.
-- **Projects:** 12 projects with live previews, short descriptions, tags and links to the source code and live demo.
+- **Projects:** 14 projects with live previews, short descriptions, tags and links to the source code and live demo.
 - **Project Highlights:** what I learned from building each project.
 - **Contact:** a working contact form that sends messages straight to my inbox through EmailJS, next to a rotating 3D planet.
 
@@ -18,6 +18,8 @@ The site is a single-page React app with interactive 3D scenes built on Three.js
 
 | Project | Built with | Source | Live demo |
 | --- | --- | --- | --- |
+| Citizen Request Tracker | C#, ASP.NET Core, EF Core, SQLite | [Code](https://github.com/sizwendlovu01/Citizen-Request-Tracker) | [Live](https://citizenrequesttracker.vercel.app) |
+| AI Fitness Assistant | Next.js, TypeScript, Gemini AI, Convex | [Code](https://github.com/sizwendlovu01/AI-Assistant) | [Live](https://ai-assistant-beige-nine.vercel.app) |
 | Twitter Clone | HTML, CSS, JavaScript | [Code](https://github.com/sizwendlovu01/Twitter-Cloone) | [Live](https://twitterclone112.netlify.app) |
 | Google Keep Clone | HTML, CSS, JavaScript | [Code](https://github.com/sizwendlovu01/Google-Keep-Clone) | [Live](https://googw.netlify.app) |
 | Advice App | React, Advice Slip API | [Code](https://github.com/sizwendlovu01/advice-app) | [Live](https://advice-app-gold.vercel.app) |

@@ -36,6 +36,8 @@ import {
   googleKeepPreview,
   twitterPreview,
   teslaPreview,
+  aiAssistantPreview,
+  citizenTrackerPreview,
 } from "../assets";
 
 export const navLinks = [
@@ -132,6 +134,20 @@ const experiences = [
 
 const highlights = [
   {
+    project: "Citizen Request Tracker",
+    stack: "C# / ASP.NET Core / SQLite",
+    highlight:
+      "Building this in C# taught me to keep business rules in one service layer, use roles to protect pages and save each status change and its history in a single transaction.",
+    link: "https://citizenrequesttracker.vercel.app",
+  },
+  {
+    project: "AI Fitness Assistant",
+    stack: "Next.js / TypeScript / Gemini AI",
+    highlight:
+      "Connecting a voice assistant to an AI model taught me how to turn a conversation into structured data and save it to a real-time database for each signed-in user.",
+    link: "https://ai-assistant-beige-nine.vercel.app",
+  },
+  {
     project: "Twitter Clone",
     stack: "HTML / CSS / JavaScript",
     highlight:
@@ -218,6 +234,50 @@ const highlights = [
 ];
 
 const projects = [
+  {
+    name: "Citizen Request Tracker",
+    description:
+      "Built a municipal service request system in C# with ASP.NET Core Razor Pages and Entity Framework Core. Citizens report problems like potholes and get a reference number to track them. Staff move each request through clear status rules and every change is saved in an audit trail.",
+    tags: [
+      {
+        name: "csharp",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "aspnetcore",
+        color: "green-text-gradient",
+      },
+      {
+        name: "sqlite",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: citizenTrackerPreview,
+    source_code_link: "https://github.com/sizwendlovu01/Citizen-Request-Tracker",
+    source_code_link1: "https://citizenrequesttracker.vercel.app",
+  },
+  {
+    name: "AI Fitness Assistant",
+    description:
+      "Built an AI fitness assistant with Next.js and TypeScript. Users talk to a voice assistant about their goals and the Gemini AI model generates a personalised workout plan and diet program. Includes Clerk sign-in and a real-time Convex database.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "typescript",
+        color: "green-text-gradient",
+      },
+      {
+        name: "gemini-ai",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: aiAssistantPreview,
+    source_code_link: "https://github.com/sizwendlovu01/AI-Assistant",
+    source_code_link1: "https://ai-assistant-beige-nine.vercel.app",
+  },
   {
     name: "Twitter Clone",
     description:
